@@ -1,0 +1,6 @@
+{
+  "name": "Solution Hub Consulting",
+  "description": "Complete highway and infrastructure engineering, topographical surveys, and NHAI/DM NOC consultancy in Bhopal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
